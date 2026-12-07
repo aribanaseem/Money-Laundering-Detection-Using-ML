@@ -13,8 +13,9 @@ The objective is to compare different machine learning models, evaluate their ab
 This project uses the **HI-Small synthetic transaction dataset** from IBM's Anti-Money Laundering (AML) dataset.
 
 - **Original source:** [IBM AML Dataset](https://github.com/IBM/AML-Data)
-- **Alternative download:** [Kaggle – IBM Transactions for Anti-Money Laundering](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml)
 - **Dataset file:** `HI-Small_Trans.csv`
+- **Dataset Link** https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml?select=HI-Small_Trans.csv
+- **Alternative download:** [Kaggle – IBM Transactions for Anti-Money Laundering](https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml)
 - **Transactions:** Approximately 5.08 million
 - **Licence:** CDLA-Sharing-1.0
 
