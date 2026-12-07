@@ -23,13 +23,8 @@ The data is synthetically generated using a multi-agent virtual-world model. It 
 AML-Project/
 ├── README.md
 ├── Detecting_Money_Laundering_Transactions.ipynb
-├── requirements.txt
-├── .gitignore
-├── data/
-│   └── README.md
 └── outputs/
-    └── README.md
-```
+
 
 The notebook generates the result files in `outputs/` when it is run.
 
