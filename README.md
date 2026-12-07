@@ -19,7 +19,7 @@ The data is synthetically generated using a multi-agent virtual-world model. It 
 
 ## Repository structure
 
-```text
+text
 AML-Project/
 ├── README.md
 ├── Detecting_Money_Laundering_Transactions.ipynb
